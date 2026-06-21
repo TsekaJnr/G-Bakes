@@ -45,7 +45,6 @@
   }
   @media (pointer: coarse) { .cursor { display: none; } }
 
-  /* ===== NAV ===== */
   nav {
     position: fixed; top: 0; left: 0; right: 0; z-index: 100;
     background: rgba(253,246,239,0.92);
@@ -95,7 +94,7 @@
     .nav-links.open { display: flex; }
   }
 
-  /* ===== HERO ===== */
+ 
   .hero {
     min-height: 100vh;
     background: linear-gradient(135deg, #fdf0e8 0%, #fbe4d8 50%, #f9d4e0 100%);
@@ -216,7 +215,6 @@
   .marquee-dot { color: var(--rose); font-size: 1.2rem; }
   @keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
 
-  /* ===== SECTION WRAPPER ===== */
   section { padding: 80px 5vw; }
   .section-label {
     font-size: 0.8rem; letter-spacing: 0.12em; font-weight: 600;
@@ -231,7 +229,6 @@
   }
   .section-subtitle { color: var(--text-mid); font-size: 1rem; line-height: 1.7; max-width: 550px; }
 
-  /* ===== ABOUT ===== */
   #about { background: white; }
   .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
   @media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; gap: 40px; } }
@@ -259,7 +256,6 @@
   }
   .about-stat span { font-size: 0.85rem; color: var(--text-mid); }
 
-  /* ===== MENU ===== */
   #menu { background: var(--cream); }
   .menu-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 3rem; flex-wrap: wrap; gap: 1rem; }
   .filter-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -324,7 +320,6 @@
   .add-btn.added { background: #4caf50; animation: pop 0.3s ease; }
   @keyframes pop { 0%{transform:scale(1)} 50%{transform:scale(1.3)} 100%{transform:scale(1)} }
 
-  /* ===== PROCESS ===== */
   #process { background: var(--chocolate); color: white; text-align: center; }
   #process .section-title { color: white; }
   #process .section-label { color: var(--gold-light); }
@@ -356,7 +351,6 @@
   }
   .process-step p { font-size: 0.85rem; color: rgba(255,255,255,0.65); line-height: 1.6; }
 
-  /* ===== ORDER ===== */
   #order { background: var(--cream-dark); }
   .order-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
   @media (max-width: 900px) { .order-grid { grid-template-columns: 1fr; } }
@@ -388,7 +382,6 @@
   .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
   @media (max-width: 500px) { .form-row { grid-template-columns: 1fr; } }
 
-  /* Size selector */
   .size-opts { display: flex; gap: 10px; flex-wrap: wrap; }
   .size-opt { flex: 1; min-width: 80px; }
   .size-opt input[type=radio] { display: none; }
@@ -406,7 +399,6 @@
     box-shadow: 0 0 0 3px rgba(244,167,185,0.2);
   }
 
-  /* Flavor pills */
   .flavor-grid { display: flex; flex-wrap: wrap; gap: 8px; }
   .flavor-pill {
     padding: 8px 14px; border-radius: 50px;
@@ -429,7 +421,6 @@
   }
   .order-submit:hover { background: var(--rose-dark); transform: translateY(-2px); box-shadow: 0 8px 25px rgba(196,90,120,0.35); }
 
-  /* Cart summary */
   .cart-summary {
     position: sticky; top: 90px;
     background: white; border-radius: 28px;
@@ -465,7 +456,6 @@
   .cart-total strong { font-family: 'Playfair Display', serif; font-size: 1.1rem; }
   .cart-total .total-price { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--rose-dark); font-weight: 700; }
 
-  /* ===== TESTIMONIALS ===== */
   #testimonials { background: white; }
   .testi-grid {
     display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -492,7 +482,6 @@
   .testi-name { font-weight: 600; font-size: 0.9rem; color: var(--chocolate); }
   .testi-occasion { font-size: 0.78rem; color: var(--text-mid); }
 
-  /* ===== GALLERY ===== */
   #gallery { background: var(--cream); }
   .gallery-grid {
     display: grid;
@@ -518,7 +507,6 @@
   }
   .gallery-item:hover .gallery-item-overlay span { opacity: 1; transform: scale(1); }
 
-  /* ===== FOOTER ===== */
   footer {
     background: var(--chocolate); color: rgba(255,255,255,0.8);
     padding: 60px 5vw 40px;
@@ -559,7 +547,6 @@
     font-size: 0.8rem; color: rgba(255,255,255,0.45);
   }
 
-  /* ===== TOAST ===== */
   .toast {
     position: fixed; bottom: 24px; left: 50%;
     transform: translateX(-50%) translateY(100px);
@@ -572,11 +559,9 @@
   }
   .toast.show { transform: translateX(-50%) translateY(0); }
 
-  /* ===== SCROLL REVEAL ===== */
   .reveal { opacity: 0; transform: translateY(30px); transition: all 0.7s ease; }
   .reveal.visible { opacity: 1; transform: translateY(0); }
 
-  /* ===== WHATSAPP FLOAT ===== */
   .wa-float {
     position: fixed; bottom: 24px; right: 24px; z-index: 200;
     width: 56px; height: 56px; border-radius: 50%;
@@ -595,7 +580,6 @@
 
 <div class="cursor" id="cursor"></div>
 
-<!-- NAV -->
 <nav id="navbar">
   <div class="nav-logo">🎂 Gugu's <span>Treats</span></div>
   <div class="nav-links" id="navLinks">
@@ -615,12 +599,11 @@
   </div>
 </nav>
 
-<!-- HERO -->
 <section class="hero" id="home">
   <div class="hero-content">
     <div class="hero-badge">✨ Handcrafted with Love in South Africa</div>
     <h1>Life is <em>Sweeter</em> with Every Slice</h1>
-    <p>Custom cakes baked fresh for your most memorable moments — birthdays, weddings, baby showers, and everything in between.</p>
+    <p>Custom cakes baked fresh for your most memorable moments — birthdays, weddings, baby showers and everything in between.</p>
     <div class="hero-btns">
       <a href="#menu" class="btn-primary">🎂 Browse Cakes</a>
       <a href="#order" class="btn-outline">Place an Order</a>
@@ -643,12 +626,10 @@
   </div>
 </section>
 
-<!-- MARQUEE -->
 <div class="marquee-wrap">
   <div class="marquee-track" id="marqueeTrack"></div>
 </div>
 
-<!-- ABOUT -->
 <section id="about">
   <div class="about-grid">
     <div class="about-img-grid reveal">
@@ -660,7 +641,7 @@
     <div class="reveal" style="animation-delay:0.2s">
       <div class="section-label">Our Story</div>
       <h2 class="section-title">Baked Fresh, Delivered with <em style="color:var(--rose-dark);font-style:italic">Joy</em></h2>
-      <p class="section-subtitle">Hi, I'm Gugu! What started as a passion for baking in my grandmother's kitchen has grown into a small business built on love, quality ingredients, and the joy of making people's celebrations unforgettable.</p>
+      <p class="section-subtitle">Hi, I'm Gugu! What started as a passion for baking in my grandmother's kitchen has grown into a small business built on love, quality ingredients and the joy of making people's celebrations unforgettable.</p>
       <p style="color:var(--text-mid);font-size:0.9rem;line-height:1.7;margin-top:1rem">Every cake is made to order — no bulk baking here. Your celebration deserves something truly special, made from scratch just for you.</p>
       <div class="about-stat-strip">
         <div class="about-stat"><strong>500+</strong><span>Happy Customers</span></div>
@@ -671,7 +652,6 @@
   </div>
 </section>
 
-<!-- MENU -->
 <section id="menu">
   <div class="menu-header">
     <div>
@@ -689,7 +669,6 @@
   <div class="cakes-grid" id="cakesGrid"></div>
 </section>
 
-<!-- PROCESS -->
 <section id="process">
   <div style="text-align:center">
     <div class="section-label">Simple & Easy</div>
@@ -701,7 +680,7 @@
       <div class="step-num">1</div>
       <span class="step-icon">🎂</span>
       <h3>Choose Your Cake</h3>
-      <p>Browse our menu and select your favourite cake style, flavour, and size.</p>
+      <p>Browse our menu and select your favourite cake style, flavour and size.</p>
     </div>
     <div class="process-step reveal" style="animation-delay:0.15s">
       <div class="step-num">2</div>
@@ -713,7 +692,7 @@
       <div class="step-num">3</div>
       <span class="step-icon">💬</span>
       <h3>Order via WhatsApp</h3>
-      <p>We confirm your order, discuss any details, and arrange payment.</p>
+      <p>We confirm your order, discuss any details and arrange payment.</p>
     </div>
     <div class="process-step reveal" style="animation-delay:0.45s">
       <div class="step-num">4</div>
@@ -724,7 +703,6 @@
   </div>
 </section>
 
-<!-- ORDER -->
 <section id="order">
   <div>
     <div class="section-label">Custom Orders</div>
@@ -841,7 +819,7 @@
       </button>
     </div>
 
-    <!-- CART -->
+
     <div class="cart-summary reveal" style="animation-delay:0.2s">
       <div class="cart-title">
         Your Cart 🛒
@@ -866,7 +844,6 @@
   </div>
 </section>
 
-<!-- TESTIMONIALS -->
 <section id="testimonials">
   <div style="text-align:center">
     <div class="section-label">Love Letters</div>
@@ -886,12 +863,11 @@
   <div class="gallery-grid" id="galleryGrid"></div>
 </section>
 
-<!-- FOOTER -->
 <footer>
   <div class="footer-grid">
     <div class="footer-brand">
       <div class="nav-logo">🎂 Gugu's <span>Treats</span></div>
-      <p>Handcrafted cakes made with love, fresh ingredients, and a whole lot of sugar. Based in Johannesburg, South Africa 🇿🇦</p>
+      <p>Handcrafted cakes made with love, fresh ingredients and a whole lot of sugar. Based in Johannesburg, South Africa 🇿🇦</p>
       <div class="footer-social">
         <a class="social-btn" href="https://wa.me/27000000000" target="_blank">📱</a>
         <a class="social-btn" href="#" target="_blank">📸</a>
@@ -924,20 +900,17 @@
   </div>
 </footer>
 
-<!-- TOAST -->
 <div class="toast" id="toast"></div>
 
-<!-- WHATSAPP FLOAT -->
 <a class="wa-float" href="https://wa.me/27000000000" target="_blank" title="Chat on WhatsApp">💬</a>
 
 <script>
-// ===== DATA =====
 const cakes = [
   { id:1, name:"Red Velvet Dream", cat:"birthday", tag:"Bestseller", tagClass:"bestseller", img:"https://images.unsplash.com/photo-1586788680434-30d324b2d46f?w=500&q=80", desc:"Velvety red layers with cream cheese frosting. A show-stopping classic.", price:350, unit:"from" },
   { id:2, name:"Choco Fudge Overload", cat:"birthday", tag:"Fan Favourite", tagClass:"bestseller", img:"https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=500&q=80", desc:"Triple chocolate layers with ganache drip and chocolate shavings.", price:380, unit:"from" },
   { id:3, name:"Vanilla Elegance", cat:"wedding", tag:"New", tagClass:"new", img:"https://images.unsplash.com/photo-1519869325930-281384150729?w=500&q=80", desc:"Delicate vanilla bean sponge with Swiss meringue buttercream, perfect for weddings.", price:650, unit:"from" },
-  { id:4, name:"Lemon Bliss", cat:"special", tag:"Seasonal", tagClass:"", img:"https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=500&q=80", desc:"Zesty lemon layers with elderflower cream — light, fresh, and bright.", price:320, unit:"from" },
-  { id:5, name:"Black Forest Beauty", cat:"special", tag:"", tagClass:"", img:"https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=500&q=80", desc:"Dark chocolate sponge, cherries, and lashings of fresh cream. German classic.", price:400, unit:"from" },
+  { id:4, name:"Lemon Bliss", cat:"special", tag:"Seasonal", tagClass:"", img:"https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=500&q=80", desc:"Zesty lemon layers with elderflower cream — light, fresh and bright.", price:320, unit:"from" },
+  { id:5, name:"Black Forest Beauty", cat:"special", tag:"", tagClass:"", img:"https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=500&q=80", desc:"Dark chocolate sponge, cherries and lashings of fresh cream. German classic.", price:400, unit:"from" },
   { id:6, name:"Rainbow Fiesta", cat:"birthday", tag:"Kids Fave!", tagClass:"bestseller", img:"https://images.unsplash.com/photo-1560008581-09826d1de69e?w=500&q=80", desc:"Six layers of colour with buttercream and sprinkles. Pure joy in cake form.", price:420, unit:"from" },
   { id:7, name:"Floral Dream Tier", cat:"wedding", tag:"Signature", tagClass:"new", img:"https://images.unsplash.com/photo-1623428187425-5b6e6b576c0c?w=500&q=80", desc:"3-tier masterpiece adorned with edible flowers and silk ribbons of frosting.", price:1200, unit:"from" },
   { id:8, name:"Mini Cupcake Box (12)", cat:"cupcake", tag:"Party Pack", tagClass:"", img:"https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?w=500&q=80", desc:"Box of 12 beautifully decorated cupcakes in your chosen flavour and colour palette.", price:280, unit:"box" },
@@ -966,7 +939,6 @@ const galleryImgs = [
 
 const marqueeItems = ["Red Velvet", "Wedding Cakes", "Cupcakes", "Custom Orders", "Birthday Magic", "Baby Showers", "Corporate Events", "Gifting"];
 
-// ===== CART =====
 let cart = [];
 
 function addToCart(cake) {
@@ -1009,7 +981,6 @@ function updateCart() {
   }
 }
 
-// ===== RENDER CAKES =====
 function renderCakes(filter = 'all') {
   const filtered = filter === 'all' ? cakes : cakes.filter(c => c.cat === filter);
   document.getElementById('cakesGrid').innerHTML = filtered.map(cake => `
@@ -1045,7 +1016,6 @@ function filterCakes(cat, btn) {
   renderCakes(cat);
 }
 
-// ===== RENDER TESTIMONIALS =====
 function renderTestimonials() {
   document.getElementById('testiGrid').innerHTML = testimonials.map(t => `
     <div class="testi-card reveal">
@@ -1063,7 +1033,6 @@ function renderTestimonials() {
   observeReveal();
 }
 
-// ===== RENDER GALLERY =====
 function renderGallery() {
   document.getElementById('galleryGrid').innerHTML = galleryImgs.map(src => `
     <div class="gallery-item">
@@ -1073,7 +1042,6 @@ function renderGallery() {
   `).join('');
 }
 
-// ===== MARQUEE =====
 function renderMarquee() {
   const items = [...marqueeItems, ...marqueeItems].map(t =>
     `<span class="marquee-item">${t}<span class="marquee-dot">✦</span></span>`
@@ -1082,10 +1050,8 @@ function renderMarquee() {
   track.innerHTML = items + items;
 }
 
-// ===== FLAVORS =====
 function toggleFlavor(el) { el.classList.toggle('selected'); }
 
-// ===== ORDER =====
 function submitOrder() {
   const name = document.getElementById('fname').value.trim();
   const phone = document.getElementById('fphone').value.trim();
@@ -1124,7 +1090,6 @@ Looking forward to creating something beautiful! 💕`;
   showToast('🎉 Opening WhatsApp... See you there!');
 }
 
-// ===== TOAST =====
 function showToast(msg) {
   const t = document.getElementById('toast');
   t.textContent = msg;
@@ -1132,7 +1097,6 @@ function showToast(msg) {
   setTimeout(() => t.classList.remove('show'), 3000);
 }
 
-// ===== SCROLL REVEAL =====
 function observeReveal() {
   const io = new IntersectionObserver((entries) => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
@@ -1140,7 +1104,6 @@ function observeReveal() {
   document.querySelectorAll('.reveal:not(.visible)').forEach(el => io.observe(el));
 }
 
-// ===== CURSOR =====
 document.addEventListener('mousemove', e => {
   const c = document.getElementById('cursor');
   c.style.left = e.clientX - 10 + 'px';
@@ -1149,13 +1112,11 @@ document.addEventListener('mousemove', e => {
 document.addEventListener('mousedown', () => document.getElementById('cursor').style.transform = 'scale(1.5)');
 document.addEventListener('mouseup', () => document.getElementById('cursor').style.transform = 'scale(1)');
 
-// ===== NAV SCROLL =====
 window.addEventListener('scroll', () => {
   const nav = document.getElementById('navbar');
   nav.style.boxShadow = window.scrollY > 20 ? '0 4px 20px rgba(61,31,15,0.1)' : 'none';
 });
 
-// ===== HAMBURGER =====
 function toggleMenu() {
   document.getElementById('navLinks').classList.toggle('open');
 }
@@ -1163,12 +1124,10 @@ document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click
   document.getElementById('navLinks').classList.remove('open');
 }));
 
-// ===== SET MIN DATE =====
 const today = new Date();
 today.setDate(today.getDate() + 3);
 document.getElementById('fdate').min = today.toISOString().split('T')[0];
 
-// ===== INIT =====
 renderMarquee();
 renderCakes();
 renderTestimonials();
